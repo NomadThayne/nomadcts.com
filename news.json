@@ -1,11 +1,27 @@
 {
-  "updated": "Dec 4, 2026 at 16:29 UTC",
+  "updated": "Dec 5, 2026 at 16:39 UTC",
   "articles": [
     {
-      "title": "OpenAI Annualized Revenue Stalls at $50 Billion Ahead of Potential IPO",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo/",
+      "title": "Retailers Turn Christmas Countdowns Into Holiday Spending",
+      "link": "https://www.pymnts.com/news/retail/2026/retailers-turn-christmas-countdowns-into-holiday-spending/",
+      "date": "Dec 5, 2026",
+      "desc": "&#160; Waiting for Christmas used to require patience. Now it requires refrigerator space. Cheese Brothers sells an Advent calendar containing 12 full-size…",
+      "source": "PYMNTS",
+      "cssClass": "source-pymnts"
+    },
+    {
+      "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
+      "link": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed",
       "date": "Dec 4, 2026",
-      "desc": "OpenAI’s annualized revenue remained flat at roughly $50 billion at the close of November, despite the company’s efforts to increase its sales ahead of its…",
+      "desc": "HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing…",
+      "source": "Finextra",
+      "cssClass": "source-finextra"
+    },
+    {
+      "title": "US Officials Link Recent CIA and FBI Hacks to Chinese Operatives Using AI",
+      "link": "https://www.pymnts.com/cybersecurity/2026/us-officials-link-recent-cia-and-fbi-hacks-to-chinese-operatives-using-ai/",
+      "date": "Dec 5, 2026",
+      "desc": "Recent hacks of computer systems of the Central Intelligence Agency (CIA) and the Federal Bureau of Investigation (FBI) were most likely done by…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -18,10 +34,10 @@
       "cssClass": "source-finextra"
     },
     {
-      "title": "Banks Face Up to $25 Billion Bill as AI Speeds Threat to Encryption",
-      "link": "https://www.pymnts.com/cybersecurity/2026/banks-face-up-to-25-billion-bill-as-ai-speeds-threat-to-encryption/",
-      "date": "Dec 4, 2026",
-      "desc": "Global banks may have to spend billions of dollars sooner than planned to protect the codes that secure payments and customer data. Regulators in Europe, the…",
+      "title": "FedNow’s Instant Cross-Border Payment Capabilities to Launch Jan. 4",
+      "link": "https://www.pymnts.com/news/cross-border-payments/2026/fednows-instant-cross-border-payment-capabilities-to-launch-jan-4/",
+      "date": "Dec 5, 2026",
+      "desc": "The FedNow® Service’s new cross-border transaction capabilities will become available to participating financial institutions on Jan. 4, Federal Reserve…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -30,22 +46,6 @@
       "link": "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability?utm_medium=rssfinextra&utm_source=finextrafeed",
       "date": "Dec 4, 2026",
       "desc": "Cross-border money movement company Thunes has agreed to buy European digital asset and payment infrastructure provider Januar. Financial terms were not…",
-      "source": "Finextra",
-      "cssClass": "source-finextra"
-    },
-    {
-      "title": "Finance AI Earns Its Keep by Turning Receivables Into Cash",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/finance-ai-earns-its-keep-by-turning-receivables-into-cash/",
-      "date": "Dec 4, 2026",
-      "desc": "Watch more: The Digital Shift With Billtrust’s Lee An Schommer Artificial intelligence is approaching a consequential transition in corporate finance, from…",
-      "source": "PYMNTS",
-      "cssClass": "source-pymnts"
-    },
-    {
-      "title": "ECB to reuse European Payments Council standards for digital euro",
-      "link": "https://www.finextra.com/newsarticle/48856/ecb-to-reuse-european-payments-council-standards-for-digital-euro?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 4, 2026",
-      "desc": "The European Central Bank and the European Payments Council have signed a Memorandum of Understanding to support the development of the digital euro by reusing…",
       "source": "Finextra",
       "cssClass": "source-finextra"
     }
