@@ -1,51 +1,51 @@
 {
-  "updated": "Dec 6, 2026 at 16:39 UTC",
+  "updated": "Dec 7, 2026 at 21:06 UTC",
   "articles": [
     {
-      "title": "Retailers Turn Christmas Countdowns Into Holiday Spending",
-      "link": "https://www.pymnts.com/news/retail/2026/retailers-turn-christmas-countdowns-into-holiday-spending/",
-      "date": "Dec 5, 2026",
-      "desc": "&#160; Waiting for Christmas used to require patience. Now it requires refrigerator space. Cheese Brothers sells an Advent calendar containing 12 full-size…",
+      "title": "Fed Says Americans Finding It Harder to Get Credit",
+      "link": "https://www.pymnts.com/economy/2026/fed-says-americans-finding-it-harder-to-get-credit/",
+      "date": "Dec 7, 2026",
+      "desc": "New Federal Reserve data shows Americans continuing to worry about the labor market, household finances and access to credit. The Federal Reserve Bank of New…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
     {
-      "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
-      "link": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 4, 2026",
-      "desc": "HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing…",
+      "title": "Metro Bank business customers shut out of accounts for several days",
+      "link": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 7, 2026",
+      "desc": "Metro Bank says that it has finally fixed an outage that saw thousands of business customers locked out their accounts for several days.",
       "source": "Finextra",
       "cssClass": "source-finextra"
     },
     {
-      "title": "US Officials Link Recent CIA and FBI Hacks to Chinese Operatives Using AI",
-      "link": "https://www.pymnts.com/cybersecurity/2026/us-officials-link-recent-cia-and-fbi-hacks-to-chinese-operatives-using-ai/",
-      "date": "Dec 5, 2026",
-      "desc": "Recent hacks of computer systems of the Central Intelligence Agency (CIA) and the Federal Bureau of Investigation (FBI) were most likely done by…",
+      "title": "The Vibe-Coding Boom Has Its First Casualties",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/the-vibe-coding-boom-has-its-first-casualties/",
+      "date": "Dec 7, 2026",
+      "desc": "Vibe coding was all the rage as artificial intelligence made it possible for people with little or no programming experience to build websites, software and…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
     {
-      "title": "New York regulator seeks details of AI use in financial services",
-      "link": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 4, 2026",
-      "desc": "The New York State Department of Financial Services is asking banks, fintechs and artificial intelligence developers for details on the use and oversight of…",
+      "title": "US Bank names Shankar Arumugavelu chief information and technology officer",
+      "link": "https://www.finextra.com/newsarticle/48866/us-bank-names-shankar-arumugavelu-chief-information-and-technology-officer?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 7, 2026",
+      "desc": "US Bank has hired Verizon veteran Shankar Arumugavelu as SEVP and chief information and technology officer.",
       "source": "Finextra",
       "cssClass": "source-finextra"
     },
     {
-      "title": "FedNow’s Instant Cross-Border Payment Capabilities to Launch Jan. 4",
-      "link": "https://www.pymnts.com/news/cross-border-payments/2026/fednows-instant-cross-border-payment-capabilities-to-launch-jan-4/",
-      "date": "Dec 5, 2026",
-      "desc": "The FedNow® Service’s new cross-border transaction capabilities will become available to participating financial institutions on Jan. 4, Federal Reserve…",
+      "title": "White House AI Approach Leaves Tech World Uncertain",
+      "link": "https://www.pymnts.com/legal/2026/white-house-ai-approach-leaves-tech-world-uncertain/",
+      "date": "Dec 7, 2026",
+      "desc": "The departure of former White House Chief of Staff Susie Wiles has reportedly left the tech world worried about the Trump administration’s artificial…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
     {
-      "title": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability",
-      "link": "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 4, 2026",
-      "desc": "Cross-border money movement company Thunes has agreed to buy European digital asset and payment infrastructure provider Januar. Financial terms were not…",
+      "title": "Canada's Interac hit by AI-assisted security incident",
+      "link": "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 7, 2026",
+      "desc": "Canadian payments network Interac says that it has suffered an AI-assisted \"data security incident\".",
       "source": "Finextra",
       "cssClass": "source-finextra"
     }
