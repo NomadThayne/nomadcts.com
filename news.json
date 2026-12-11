@@ -1,51 +1,51 @@
 {
-  "updated": "Dec 9, 2026 at 22:52 UTC",
+  "updated": "Dec 11, 2026 at 00:48 UTC",
   "articles": [
     {
-      "title": "Banks Build International Transfers Into Everyday Accounts",
-      "link": "https://www.pymnts.com/news/banking/2026/banks-build-international-transfers-into-everyday-accounts/",
-      "date": "Dec 9, 2026",
-      "desc": "International money transfers are becoming part of the competition for consumers’ primary bank accounts. Recent developments in the Philippines and the United…",
+      "title": "Cyberattacks Hit More Than a Dozen State Workforce Agencies",
+      "link": "https://www.pymnts.com/cybersecurity/2026/cyberattacks-hit-more-than-a-dozen-state-workforce-agencies/",
+      "date": "Dec 11, 2026",
+      "desc": "More than a dozen state departments of labor have been targeted by cyberattacks, the New Jersey Department of Labor and Workforce Development (NJDOL) said in a…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
     {
-      "title": "ClearBank agrees Inmar Services acquisition for US push",
-      "link": "https://www.finextra.com/newsarticle/48882/clearbank-agrees-inmar-services-acquisition-for-us-push?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 9, 2026",
-      "desc": "British real-time clearing and embedded banking player ClearBank is setting its sights on the US after reaching an agreement to buy Inmar Services. Terms were…",
+      "title": "Rogo raises $400m for financial services AI OS",
+      "link": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 11, 2026",
+      "desc": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
       "source": "Finextra",
       "cssClass": "source-finextra"
     },
     {
-      "title": "Global Insurance Regulators Flag Rising AI Cyber and Liability Risks",
-      "link": "https://www.pymnts.com/cybersecurity/2026/global-insurance-regulators-flag-rising-ai-cyber-and-liability-risks/",
-      "date": "Dec 9, 2026",
-      "desc": "The impact of artificial intelligence (AI) on insurers’ cyber resilience has become a priority for supervisors in the global insurance sector, according to…",
+      "title": "AI’s Latest Releases Target the Cost of Getting Work Done",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ais-latest-releases-target-the-cost-of-getting-work-done/",
+      "date": "Dec 11, 2026",
+      "desc": "The frontier labs held back this week, with no new flagship models from OpenAI, Google or Anthropic, and the action moved to the back office. Microsoft and…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
     {
-      "title": "Hargreaves Lansdown customer data stolen in cyber-attack",
-      "link": "https://www.finextra.com/newsarticle/48879/hargreaves-lansdown-customer-data-stolen-in-cyber-attack?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 9, 2026",
-      "desc": "UK-based wealth management platform Hargreaves Lansdown says that personal information including National Insurance numbers have been stolen in a cyber-attack.",
+      "title": "PayPal brings BNPL options to Apple Pay",
+      "link": "https://www.finextra.com/newsarticle/48885/paypal-brings-bnpl-options-to-apple-pay?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 10, 2026",
+      "desc": "PayPal is bringing its buy now, pay later service to US customers checking out online and in-store with Apple Pay.",
       "source": "Finextra",
       "cssClass": "source-finextra"
     },
     {
-      "title": "Fig Founder Raises $41 Million to Challenge Salesforce and SAP With AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/fig-founder-raises-41-million-to-challenge-salesforce-and-sap-with-ai/",
-      "date": "Dec 9, 2026",
-      "desc": "The race to bring artificial intelligence-generated software into the enterprise is moving beyond prototypes. Hercules, a startup founded by former Fig CEO…",
+      "title": "FDIC Clears Affirm to Build Its Own Bank",
+      "link": "https://www.pymnts.com/legal/bank-regulation/2026/fdic-clears-affirm-to-build-its-own-bank/",
+      "date": "Dec 10, 2026",
+      "desc": "Buy now, pay later (BNPL) provider Affirm will soon have an Affirm Bank subsidiary that will take deposits and originate loans, the company said in a Thursday…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
     {
-      "title": "ECB president Lagarde says digital euro accounts will be capped at €3000",
-      "link": "https://www.finextra.com/newsarticle/48878/ecb-president-lagarde-says-digital-euro-accounts-will-be-capped-at-3000?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 9, 2026",
-      "desc": "European Central Bank president Christine Lagarde has moved to allay bank fears about the impact of a digital euro on deposits, saying that the amount that…",
+      "title": "NAB hit by DDoS attack",
+      "link": "https://www.finextra.com/newsarticle/48884/nab-hit-by-ddos-attack?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 10, 2026",
+      "desc": "National Australia Bank says that disruption to its digital services this week was caused by a DDoS attack and that its systems were not hacked.",
       "source": "Finextra",
       "cssClass": "source-finextra"
     }
