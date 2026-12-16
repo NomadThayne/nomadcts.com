@@ -1,51 +1,51 @@
 {
-  "updated": "Dec 16, 2026 at 03:17 UTC",
+  "updated": "Dec 16, 2026 at 18:29 UTC",
   "articles": [
     {
-      "title": "Klarna Pays $16 Million to Settle FTC Buyer Protection Claims",
-      "link": "https://www.pymnts.com/legal/2026/klarna-pays-16-million-to-settle-ftc-buyer-protection-claims/",
+      "title": "4 States Seek Nationwide Halt to High-Risk AI Development",
+      "link": "https://www.pymnts.com/legal/2026/4-states-seek-nationwide-halt-to-high-risk-ai-development/",
       "date": "Dec 16, 2026",
-      "desc": "Klarna told PYMNTS Tuesday (Dec. 15) that it has improved how it explains Buyer Protection after resolving an issue with the Federal Trade Commission (FTC).…",
+      "desc": "Four state attorneys general have asked a federal judge to halt development of the most powerful artificial intelligence models nationwide until independent…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
     {
-      "title": "Rewards challenger Yonder raises funds for European push",
-      "link": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "title": "Ramp raises $3bn at $78bn valuation",
+      "link": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation?utm_medium=rssfinextra&utm_source=finextrafeed",
       "date": "Dec 16, 2026",
-      "desc": "British credit and debit card rewards firm Yonder has raised £38.6 million in equity and debt funding to back a move into European markets.",
+      "desc": "Expense management behemoth Ramp has closed its third major raise in a matter of months, securing $3 billion in a primary financing round at a $78 billion…",
       "source": "Finextra",
       "cssClass": "source-finextra"
     },
     {
-      "title": "Banking Regulators Tell Senate Deposits Are Safe Despite AI and Quantum Threats",
-      "link": "https://www.pymnts.com/cybersecurity/2026/banking-regulators-tell-senate-deposits-are-safe-despite-ai-and-quantum-threats/",
+      "title": "Coinflow Raises $42 Million to Give Businesses a Single Access Point for Global Payment Rails",
+      "link": "https://www.pymnts.com/startups/2026/coinflow-raises-42-million-dollars-give-businesses-single-access-point-global-payment-rails/",
       "date": "Dec 16, 2026",
-      "desc": "U.S. banking regulators told a Senate committee Tuesday (Dec. 15) that Americans’ money is safe from cyberattacks even as banks are racing to upgrade their…",
+      "desc": "Coinflow raised $42 million in a funding round to expand its global payments infrastructure across the United States, Europe and Asia, the company said in a…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
     {
-      "title": "Lloyds offers customers travel eSIMs",
-      "link": "https://www.finextra.com/newsarticle/48904/lloyds-offers-customers-travel-esims?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 15, 2026",
-      "desc": "British banking giant Lloyds has teamed up with Telecom-as-a-Service platform Gigs to offer customers travel eSIMs.",
+      "title": "Google's revamped Gemini agent gets purchasing power",
+      "link": "https://www.finextra.com/newsarticle/48907/googles-revamped-gemini-agent-gets-purchasing-power?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 16, 2026",
+      "desc": "Google has given its Gemini AI agent the ability to make purchases for users as part of a wider revamp designed to help it compete with Meta's Muse and…",
       "source": "Finextra",
       "cssClass": "source-finextra"
     },
     {
-      "title": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/",
+      "title": "What Happens to Bank Security When Secrets Stop Being Secret?",
+      "link": "https://www.pymnts.com/cybersecurity/2026/what-happens-bank-security-when-secrets-stop/",
       "date": "Dec 16, 2026",
-      "desc": "Microsoft’s Copilot artificial intelligence assistant has more than twice as many commercial users per week as it had a year ago, with the total surpassing 80…",
+      "desc": "The security architecture that digital banking relies on is built around what consumers know, what they have and who they are. Passwords, smartphones and…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
     {
-      "title": "MetLife confirms data breach",
-      "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 15, 2026",
-      "desc": "MetLife is the latest in string of financial services firms to confirm that it has suffered a data breach that has left some information exposed.",
+      "title": "Klarna pays $16m to settle FTC buyer protection case",
+      "link": "https://www.finextra.com/newsarticle/48906/klarna-pays-16m-to-settle-ftc-buyer-protection-case?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 16, 2026",
+      "desc": "Klarna will pay $16 million to settle Federal Trade Commission allegations that the BNPL provider deceived consumers by falsely claiming that it provides buyer…",
       "source": "Finextra",
       "cssClass": "source-finextra"
     }
