@@ -1,11 +1,43 @@
 {
-  "updated": "Dec 16, 2026 at 18:29 UTC",
+  "updated": "Dec 17, 2026 at 14:42 UTC",
   "articles": [
     {
-      "title": "4 States Seek Nationwide Halt to High-Risk AI Development",
-      "link": "https://www.pymnts.com/legal/2026/4-states-seek-nationwide-halt-to-high-risk-ai-development/",
-      "date": "Dec 16, 2026",
-      "desc": "Four state attorneys general have asked a federal judge to halt development of the most powerful artificial intelligence models nationwide until independent…",
+      "title": "Meadowport Raises $3.5 Million to Speed NetSuite Implementations With Automation",
+      "link": "https://www.pymnts.com/back-office/2026/meadowport-raises-3-5-million-to-speed-netsuite-implementations-with-automation/",
+      "date": "Dec 17, 2026",
+      "desc": "Meadowport secured $3.5 million in seed funding to help mid-market companies implement, manage and improve their enterprise software, according to a founders…",
+      "source": "PYMNTS",
+      "cssClass": "source-pymnts"
+    },
+    {
+      "title": "Robinhood files for OCC national trust bank charter in crypto custody move",
+      "link": "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 17, 2026",
+      "desc": "Trading app Robinhood is the latest fintech to file an application with the US ​Office of the Comptroller of ‌the Currency to establish a national trust bank.",
+      "source": "Finextra",
+      "cssClass": "source-finextra"
+    },
+    {
+      "title": "Kernel Gives AI Agents an Internet They Can Use",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/kernel-gives-ai-agents-internet-they-can-use/",
+      "date": "Dec 17, 2026",
+      "desc": "Watch more: Need to Know With Kernel’s Catherine Jue Artificial intelligence agents are getting good at figuring out what needs to be done. Where they get…",
+      "source": "PYMNTS",
+      "cssClass": "source-pymnts"
+    },
+    {
+      "title": "Coinflow raises $42m",
+      "link": "https://www.finextra.com/newsarticle/48909/coinflow-raises-42m?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 17, 2026",
+      "desc": "Global payments infrastructure company Coinflow has raised $42 million in a funding round led by HSG, with participation from Cohen Private Ventures and…",
+      "source": "Finextra",
+      "cssClass": "source-finextra"
+    },
+    {
+      "title": "AWS, Ramp and Cross River Move AI Beyond the Finance Chatbot",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-ramp-and-cross-river-move-ai-beyond-the-finance-chatbot/",
+      "date": "Dec 17, 2026",
+      "desc": "Watch more: PYMNTS On Air With AWS, Cross River and Ramp Putting artificial intelligence to work in a payment workflow means deciding which steps the software…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -14,38 +46,6 @@
       "link": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation?utm_medium=rssfinextra&utm_source=finextrafeed",
       "date": "Dec 16, 2026",
       "desc": "Expense management behemoth Ramp has closed its third major raise in a matter of months, securing $3 billion in a primary financing round at a $78 billion…",
-      "source": "Finextra",
-      "cssClass": "source-finextra"
-    },
-    {
-      "title": "Coinflow Raises $42 Million to Give Businesses a Single Access Point for Global Payment Rails",
-      "link": "https://www.pymnts.com/startups/2026/coinflow-raises-42-million-dollars-give-businesses-single-access-point-global-payment-rails/",
-      "date": "Dec 16, 2026",
-      "desc": "Coinflow raised $42 million in a funding round to expand its global payments infrastructure across the United States, Europe and Asia, the company said in a…",
-      "source": "PYMNTS",
-      "cssClass": "source-pymnts"
-    },
-    {
-      "title": "Google's revamped Gemini agent gets purchasing power",
-      "link": "https://www.finextra.com/newsarticle/48907/googles-revamped-gemini-agent-gets-purchasing-power?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 16, 2026",
-      "desc": "Google has given its Gemini AI agent the ability to make purchases for users as part of a wider revamp designed to help it compete with Meta's Muse and…",
-      "source": "Finextra",
-      "cssClass": "source-finextra"
-    },
-    {
-      "title": "What Happens to Bank Security When Secrets Stop Being Secret?",
-      "link": "https://www.pymnts.com/cybersecurity/2026/what-happens-bank-security-when-secrets-stop/",
-      "date": "Dec 16, 2026",
-      "desc": "The security architecture that digital banking relies on is built around what consumers know, what they have and who they are. Passwords, smartphones and…",
-      "source": "PYMNTS",
-      "cssClass": "source-pymnts"
-    },
-    {
-      "title": "Klarna pays $16m to settle FTC buyer protection case",
-      "link": "https://www.finextra.com/newsarticle/48906/klarna-pays-16m-to-settle-ftc-buyer-protection-case?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 16, 2026",
-      "desc": "Klarna will pay $16 million to settle Federal Trade Commission allegations that the BNPL provider deceived consumers by falsely claiming that it provides buyer…",
       "source": "Finextra",
       "cssClass": "source-finextra"
     }
