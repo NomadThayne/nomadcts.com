@@ -1,11 +1,43 @@
 {
-  "updated": "Dec 23, 2026 at 15:18 UTC",
+  "updated": "Dec 24, 2026 at 15:11 UTC",
   "articles": [
     {
-      "title": "Affirm CEO Says Job Losses Greater BNPL Threat Than Inflation",
-      "link": "https://www.pymnts.com/bnpl/2026/affirm-ceo-says-job-losses-greater-bnpl-threat-than-inflation/",
+      "title": "121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL",
+      "link": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/",
+      "date": "Dec 24, 2026",
+      "desc": "Nearly half of U.S. consumers would send an artificial intelligence shopping assistant to another merchant or abandon a purchase altogether if they couldn’t…",
+      "source": "PYMNTS",
+      "cssClass": "source-pymnts"
+    },
+    {
+      "title": "Finextra's year in review",
+      "link": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 24, 2026",
+      "desc": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
+      "source": "Finextra",
+      "cssClass": "source-finextra"
+    },
+    {
+      "title": "Financially Comfortable Consumers Also Finance Everyday Expenses",
+      "link": "https://www.pymnts.com/consumer-finance/2026/financially-comfortable-consumers-also-finance-everyday-expenses/",
+      "date": "Dec 24, 2026",
+      "desc": "For consumers living paycheck to paycheck, buy now, pay later (BNPL) and credit card installment plans can provide a way to cover essential expenses. But using…",
+      "source": "PYMNTS",
+      "cssClass": "source-pymnts"
+    },
+    {
+      "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
+      "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
       "date": "Dec 23, 2026",
-      "desc": "Affirm CEO Max Levchin says a sharp rise in unemployment would pose a greater threat to the buy now, pay later (BNPL) business than enduring inflation. He made…",
+      "desc": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
+      "source": "Finextra",
+      "cssClass": "source-finextra"
+    },
+    {
+      "title": "AI Gets Its First Big Holiday Test at the Returns Counter",
+      "link": "https://www.pymnts.com/news/retail/2026/ai-gets-its-first-big-holiday-test-at-the-returns-counter/",
+      "date": "Dec 24, 2026",
+      "desc": "The sweater doesn’t fit. The coffee maker arrived broken. And somebody bought Dad the same golf shirt three years running. This Christmas, artificial…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -14,38 +46,6 @@
       "link": "https://www.finextra.com/newsarticle/48922/amazon-has-partnered-with-instinct-to-bring-agentic-commerce-into-shopping?utm_medium=rssfinextra&utm_source=finextrafeed",
       "date": "Dec 22, 2026",
       "desc": "US Amazon shoppers will offered shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct.",
-      "source": "Finextra",
-      "cssClass": "source-finextra"
-    },
-    {
-      "title": "AI’s Headlines Are Missing a Banking Success Story",
-      "link": "https://www.pymnts.com/news/banking/2026/ai-headlines-are-missing-banking-success-story/",
-      "date": "Dec 23, 2026",
-      "desc": "Each new disclosure about the shortcomings of artificial intelligence seems to invite a reassessment of the technology’s future. Banking, meanwhile, continues…",
-      "source": "PYMNTS",
-      "cssClass": "source-pymnts"
-    },
-    {
-      "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
-      "link": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 21, 2026",
-      "desc": "Raiffeisen Bank International (RBI) has successfully completed live stablecoin transactions from Austria to Canada and Poland.",
-      "source": "Finextra",
-      "cssClass": "source-finextra"
-    },
-    {
-      "title": "Mastercard Says Electronics Spending Powers Holiday Sales",
-      "link": "https://www.pymnts.com/news/retail/2026/mastercard-says-electronics-spending-powers-holiday-sales/",
-      "date": "Dec 23, 2026",
-      "desc": "American shoppers have set their sights on new gadgets this holiday season, new Mastercard research shows. The company’s latest SpendingPulse figures show…",
-      "source": "PYMNTS",
-      "cssClass": "source-pymnts"
-    },
-    {
-      "title": "Bunq wins regulatory green light in Canada",
-      "link": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 18, 2026",
-      "desc": "Dutch neobank bunq is preparing to enter the Canadian market having cleared its first regulatory hurdles in the country.",
       "source": "Finextra",
       "cssClass": "source-finextra"
     }
