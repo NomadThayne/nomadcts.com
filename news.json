@@ -1,11 +1,27 @@
 {
-  "updated": "Dec 24, 2026 at 15:11 UTC",
+  "updated": "Dec 25, 2026 at 15:17 UTC",
   "articles": [
     {
-      "title": "121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL",
-      "link": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/",
+      "title": "’Twas the Night Before Christmas at PYMNTS",
+      "link": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/",
+      "date": "Dec 25, 2026",
+      "desc": "(2026) ’Twas the night before Christmas, and all through the bank, Not a FinTech was stirring, its last funding round sank. The digital wallets were loaded…",
+      "source": "PYMNTS",
+      "cssClass": "source-pymnts"
+    },
+    {
+      "title": "Majority of Cloudflare connections are now post-quantum encrypted",
+      "link": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
       "date": "Dec 24, 2026",
-      "desc": "Nearly half of U.S. consumers would send an artificial intelligence shopping assistant to another merchant or abandon a purchase altogether if they couldn’t…",
+      "desc": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
+      "source": "Finextra",
+      "cssClass": "source-finextra"
+    },
+    {
+      "title": "CSG Forte Works to Restore Payments Platform After Weeklong Cyberattack Outage",
+      "link": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/",
+      "date": "Dec 24, 2026",
+      "desc": "Software provider CSG is making progress in restoring services in response to a security incident that caused a weeklong disruption of some of its CSG Forte…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -18,10 +34,10 @@
       "cssClass": "source-finextra"
     },
     {
-      "title": "Financially Comfortable Consumers Also Finance Everyday Expenses",
-      "link": "https://www.pymnts.com/consumer-finance/2026/financially-comfortable-consumers-also-finance-everyday-expenses/",
+      "title": "Pentagon Goes on the Offensive Against Cyber Threats",
+      "link": "https://www.pymnts.com/cybersecurity/2026/pentagon-goes-offense-against-cyber-threats/",
       "date": "Dec 24, 2026",
-      "desc": "For consumers living paycheck to paycheck, buy now, pay later (BNPL) and credit card installment plans can provide a way to cover essential expenses. But using…",
+      "desc": "The Department of War (DoW) is going on the offensive to confront cyber threats around the world, Secretary of War Pete Hegseth said in a memorandum included…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -30,22 +46,6 @@
       "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
       "date": "Dec 23, 2026",
       "desc": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
-      "source": "Finextra",
-      "cssClass": "source-finextra"
-    },
-    {
-      "title": "AI Gets Its First Big Holiday Test at the Returns Counter",
-      "link": "https://www.pymnts.com/news/retail/2026/ai-gets-its-first-big-holiday-test-at-the-returns-counter/",
-      "date": "Dec 24, 2026",
-      "desc": "The sweater doesn’t fit. The coffee maker arrived broken. And somebody bought Dad the same golf shirt three years running. This Christmas, artificial…",
-      "source": "PYMNTS",
-      "cssClass": "source-pymnts"
-    },
-    {
-      "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
-      "link": "https://www.finextra.com/newsarticle/48922/amazon-has-partnered-with-instinct-to-bring-agentic-commerce-into-shopping?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 22, 2026",
-      "desc": "US Amazon shoppers will offered shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct.",
       "source": "Finextra",
       "cssClass": "source-finextra"
     }
