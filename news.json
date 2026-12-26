@@ -1,11 +1,11 @@
 {
-  "updated": "Dec 25, 2026 at 15:17 UTC",
+  "updated": "Dec 26, 2026 at 14:31 UTC",
   "articles": [
     {
-      "title": "’Twas the Night Before Christmas at PYMNTS",
-      "link": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/",
-      "date": "Dec 25, 2026",
-      "desc": "(2026) ’Twas the night before Christmas, and all through the bank, Not a FinTech was stirring, its last funding round sank. The digital wallets were loaded…",
+      "title": "Midnight Is Free, but the View Costs $20,000",
+      "link": "https://www.pymnts.com/transportation/travel-payments/2026/midnight-is-free-view-costs-20000-dollars/",
+      "date": "Dec 26, 2026",
+      "desc": "What are you doing on New Year’s Eve? For $20,000, the Knickerbocker Hotel will let two people watch the Times Square ball drop from a rooftop, spend the night…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -18,10 +18,10 @@
       "cssClass": "source-finextra"
     },
     {
-      "title": "CSG Forte Works to Restore Payments Platform After Weeklong Cyberattack Outage",
-      "link": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/",
-      "date": "Dec 24, 2026",
-      "desc": "Software provider CSG is making progress in restoring services in response to a security incident that caused a weeklong disruption of some of its CSG Forte…",
+      "title": "’Twas the Night Before Christmas at PYMNTS",
+      "link": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/",
+      "date": "Dec 25, 2026",
+      "desc": "(2026) ’Twas the night before Christmas, and all through the bank, Not a FinTech was stirring, its last funding round sank. The digital wallets were loaded…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -34,10 +34,10 @@
       "cssClass": "source-finextra"
     },
     {
-      "title": "Pentagon Goes on the Offensive Against Cyber Threats",
-      "link": "https://www.pymnts.com/cybersecurity/2026/pentagon-goes-offense-against-cyber-threats/",
+      "title": "CSG Forte Works to Restore Payments Platform After Weeklong Cyberattack Outage",
+      "link": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/",
       "date": "Dec 24, 2026",
-      "desc": "The Department of War (DoW) is going on the offensive to confront cyber threats around the world, Secretary of War Pete Hegseth said in a memorandum included…",
+      "desc": "Software provider CSG is making progress in restoring services in response to a security incident that caused a weeklong disruption of some of its CSG Forte…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
