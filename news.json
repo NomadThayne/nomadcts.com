@@ -1,11 +1,27 @@
 {
-  "updated": "Dec 28, 2026 at 18:16 UTC",
+  "updated": "Dec 29, 2026 at 16:02 UTC",
   "articles": [
     {
-      "title": "Experian Brings Revenue Cycle Offerings to Meditech Alliance",
-      "link": "https://www.pymnts.com/healthcare/2026/experian-brings-revenue-cycle-offerings-meditech-alliance/",
-      "date": "Dec 28, 2026",
-      "desc": "Experian Health, which serves more than 60% of hospitals in the United States, is now part of healthcare technology company Meditech’s Alliance Program,…",
+      "title": "Shopify Shares Jump 45% in a Month as Merchants Win AI Shopping Agent Sales",
+      "link": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-shares-jump-45percent-in-a-month-as-merchants-win-ai-shopping-agent-sales/",
+      "date": "Dec 29, 2026",
+      "desc": "Shopify shares rose 45% since late November and hit record highs during December, driven in part by the company’s success in connecting its merchants with…",
+      "source": "PYMNTS",
+      "cssClass": "source-pymnts"
+    },
+    {
+      "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
+      "link": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 29, 2026",
+      "desc": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
+      "source": "Finextra",
+      "cssClass": "source-finextra"
+    },
+    {
+      "title": "South Korea Says North Korea Stole Record $6.9 Billion in Crypto",
+      "link": "https://www.pymnts.com/cybersecurity/2026/south-korea-says-north-korea-stole-record-6-9-billion-in-crypto/",
+      "date": "Dec 29, 2026",
+      "desc": "A new report from South Korea’s intelligence agency accuses North Korea of stealing a record $6.95 billion in digital assets during 2026. That figure, from…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -18,10 +34,10 @@
       "cssClass": "source-finextra"
     },
     {
-      "title": "When Consumers Can’t Afford Every Bill, AI Helps Decide Who Gets Paid",
-      "link": "https://www.pymnts.com/consumer-finance/2026/when-consumers-cant-afford-every-bill-ai-helps-decide-who-gets-paid/",
-      "date": "Dec 28, 2026",
-      "desc": "When a household has more bills to pay than money to do so, somebody is going to go unpaid. Increasingly, consumers are turning to artificial intelligence (AI)…",
+      "title": "Ant Group’s Robbyant Raises $989 Million for Humanoid Robots",
+      "link": "https://www.pymnts.com/news/investment-tracker/2026/ant-groups-robbyant-raises-989-million-for-humanoid-robots/",
+      "date": "Dec 29, 2026",
+      "desc": "Chinese tech company Robbyant has reportedly raised $898 million to expand its humanoid robot business. The new funding will help Robbyant — part of Ant…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -30,22 +46,6 @@
       "link": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
       "date": "Dec 24, 2026",
       "desc": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
-      "source": "Finextra",
-      "cssClass": "source-finextra"
-    },
-    {
-      "title": "Merchants Expect AI Agents to Capture 13% of Digital Sales by 2028",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028/",
-      "date": "Dec 28, 2026",
-      "desc": "Merchants expect artificial intelligence shopping agents to bring them new customers, more orders and larger baskets. They are less sure these extra sales will…",
-      "source": "PYMNTS",
-      "cssClass": "source-pymnts"
-    },
-    {
-      "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
-      "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 23, 2026",
-      "desc": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
       "source": "Finextra",
       "cssClass": "source-finextra"
     }
