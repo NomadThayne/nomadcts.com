@@ -1,11 +1,27 @@
 {
-  "updated": "Dec 30, 2026 at 15:40 UTC",
+  "updated": "Dec 31, 2026 at 15:51 UTC",
   "articles": [
     {
-      "title": "Tech Giants’ 2027 Capital Spending Could Hit $1.2 Trillion",
-      "link": "https://www.pymnts.com/big-tech/2026/tech-giants-2027-capital-spending-could-hit-1-2-trillion/",
-      "date": "Dec 30, 2026",
-      "desc": "Five American tech giants are expected to make $1.2 trillion in capital expenditures in 2027. That’s according to a report Wednesday (Dec. 30) by the Financial…",
+      "title": "112 Million Consumers Would Ask AI to Find BNPL for Essentials",
+      "link": "https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/",
+      "date": "Dec 31, 2026",
+      "desc": "Groceries, utility bills and home services top the list of purchases for which Americans would ask an artificial intelligence shopping assistant to find a…",
+      "source": "PYMNTS",
+      "cssClass": "source-pymnts"
+    },
+    {
+      "title": "UK cyberattacks hit record high in 2026 – FT",
+      "link": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "Dec 31, 2026",
+      "desc": "Financial Times research found that there were 241 material cyber incident reports to the FCA in the first 11 months of 2026.",
+      "source": "Finextra",
+      "cssClass": "source-finextra"
+    },
+    {
+      "title": "Financial Firms Must Reach Millennials in Their Favorite Apps",
+      "link": "https://www.pymnts.com/consumer-insights/2026/financial-services-firms-must-meet-millennials-in-the-digital-tools-they-use/",
+      "date": "Dec 31, 2026",
+      "desc": "Payments and financial services professionals should remember that millennials do not have a single financial profile, PYMNTS Intelligence said in a recent…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -18,10 +34,10 @@
       "cssClass": "source-finextra"
     },
     {
-      "title": "Credit Constraints Push Shoppers Toward BNPL First",
-      "link": "https://www.pymnts.com/bnpl/2026/credit-constraints-push-shoppers-toward-bnpl-first/",
-      "date": "Dec 30, 2026",
-      "desc": "Concern about potential credit card declines is reshaping how shoppers rank payment methods when their checking balances fall short, putting buy now, pay later…",
+      "title": "AI Is Already Negotiating Consumers’ Bills and Disputing Charges",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-is-already-negotiating-consumers-bills-disputing-charges/",
+      "date": "Dec 31, 2026",
+      "desc": "Many consumers are letting artificial intelligence move their money without even waiting for their go-ahead. For people struggling to deal with all their…",
       "source": "PYMNTS",
       "cssClass": "source-pymnts"
     },
@@ -30,22 +46,6 @@
       "link": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed",
       "date": "Dec 29, 2026",
       "desc": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
-      "source": "Finextra",
-      "cssClass": "source-finextra"
-    },
-    {
-      "title": "Choice Digital CEO Says Faster Payouts Alone Aren’t Enough",
-      "link": "https://www.pymnts.com/news/payment-methods/2026/choice-digital-ceo-says-faster-payouts-alone-arent-enough/",
-      "date": "Dec 30, 2026",
-      "desc": "Watch more: Fireside Chat With Choice Digital’s Jay Grinde Consumers in France favor prepaid cards for receiving corporate payouts, while those in Germany…",
-      "source": "PYMNTS",
-      "cssClass": "source-pymnts"
-    },
-    {
-      "title": "Majority of Cloudflare connections are now post-quantum encrypted",
-      "link": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "Dec 24, 2026",
-      "desc": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
       "source": "Finextra",
       "cssClass": "source-finextra"
     }
